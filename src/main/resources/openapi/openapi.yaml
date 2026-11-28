@@ -5,7 +5,7 @@ info:
   license:
     name: Apache 2.0
     url: https://www.apache.org/licenses/LICENSE-2.0.html
-  version: 3.0.4-STABLE
+  version: 3.0.5-STABLE
   summary: The Samba AD DC Manager API
 servers:
 - url: http://localhost:8080
@@ -2616,8 +2616,6 @@ components:
       - $ref: "#/components/schemas/SamAccount"
       - type: object
         properties:
-          title:
-            type: string
           homeDirectory:
             type: string
           email:
@@ -2629,8 +2627,6 @@ components:
           passwordLastSet:
             type: string
             format: date-time
-          uid:
-            type: string
           company:
             type: string
           department:
@@ -2672,6 +2668,10 @@ components:
           lastLogon:
             type: string
             format: date-time
+          title:
+            type: string
+          uid:
+            type: string
           initials:
             type: string
           displayName:
